@@ -1,11 +1,9 @@
-import CarsComponent from "@/components/cars/CarsComponent";
+import {CarsComponent} from "@/components/cars/CarsComponent";
 
 const CarsPage = () => {
     return (
-        <div>
-            <CarsComponent/>
-        </div>
-    )
-}
+        <CarsComponent/>
+    );
+};
 
 export default CarsPage;

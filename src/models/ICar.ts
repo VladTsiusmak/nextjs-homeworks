@@ -4,3 +4,5 @@ export interface ICar {
     price: number;
     year: number;
 }
+
+export type ICarCreate = Omit<ICar, 'id'>;
